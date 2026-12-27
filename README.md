@@ -22,13 +22,13 @@
 
 ```python
 class BenedictThekkel:
-    role        = "Full-Stack Engineer, Recovery Metrics (healthcare)"
-    also        = "ML Engineer, Phisaver (energy IoT), one day a week"
+    role        = "Software Engineer, Obzervr (industrial field software)"
+    previously  = ["Recovery Metrics (healthcare)", "Phisaver (energy IoT)"]
     trained_as  = "Electrical Engineer (BE, UQ 2024)"
     builds      = "complete products end to end, device to model"
-    languages   = ["Python", "TypeScript", "C++17", "C", "SQL"]
-    backend     = ["Django", "Django REST Framework", "PostgreSQL", "Celery", "Redis"]
-    frontend    = ["React", "TypeScript", "Vite"]
+    languages   = ["Python", "TypeScript", "C++17", "C", "C#", "SQL"]
+    backend     = ["Django", "Django REST Framework", "ASP.NET Core", "PostgreSQL", "Celery", "Redis"]
+    frontend    = ["React", "Angular", "TypeScript", "Vite"]
     robotics    = ["ROS 2", "OpenCV", "ONNX Runtime + CUDA", "visual SLAM", "TSDF fusion"]
     ml_ai       = ["PyTorch", "computer vision", "LLM agents", "Transformers.js", "WebGPU"]
     infra       = ["AWS", "Pulumi", "Terraform", "Ansible", "Kubernetes (k3s)", "Helm", "CI/CD"]
@@ -36,6 +36,7 @@ class BenedictThekkel:
     philosophy  = "Every number is printed by a script that asserts on it."
 ```
 
+- 🏭 &nbsp;**Now at Obzervr**, working in C#/.NET, Angular and .NET MAUI on field inspection and maintenance software
 - 🔭 &nbsp;**Two years owning a production healthcare platform** at Recovery Metrics: Django REST backend, role-based access for sensitive clinical data, AWS infrastructure, and a front end I moved from vanilla JS onto **React + Vite + TypeScript** on the live product, without a rewrite
 - 🤖 &nbsp;**Robotics in C++17.** [`ros2_pi`](https://github.com/bthek1/ros2_pi) is monocular visual SLAM on ROS 2: a Raspberry Pi 5 webcam streaming to a GPU box for ORB + PnP odometry, neural depth on CUDA, TSDF fusion, a live triangle mesh, and loop closure over a g2o pose graph
 - 🧠 &nbsp;**ML in the browser.** [`model_playground`](https://github.com/bthek1/model_playground) runs around 40 models client-side through ONNX Runtime Web on WebGPU, plus GNN training on hand-written WGSL shaders. Live at [playground.benedictthekkel.com](https://playground.benedictthekkel.com)
@@ -51,6 +52,7 @@ class BenedictThekkel:
 | [**ros2_pi**](https://github.com/bthek1/ros2_pi) | Real-time monocular visual SLAM. About 23k lines of C++17 across 11 ROS 2 packages and ~700 tests. Keyframe ATE **0.12 to 0.15 m with loop closure** against 0.36 to 0.53 m without, on TUM fr1/desk | C++17, ROS 2, OpenCV, ONNX Runtime + CUDA, g2o, GoogleTest |
 | [**model_playground**](https://github.com/bthek1/model_playground) | ~42 ML task pages (LLMs, vision, speech, segmentation, depth, GNNs) running entirely on the visitor's GPU. ~3,500 Vitest + ~400 Playwright tests, deployed by Pulumi through GitHub Actions OIDC | TypeScript, React, WebGPU / WGSL, Transformers.js, AWS S3 + CloudFront |
 | [**Market_Analyzer**](https://github.com/bthek1/Market_Analyzer) | Full-stack stock market analyser with eleven LLM agent architectures and a self-expanding knowledge graph, behind an enforced 80% coverage gate, with Grafana / Prometheus / Loki observability | Django, DRF, React, PostgreSQL, Celery, Redis, Ollama, Anthropic API |
+| [**Form Builder**](https://github.com/bthek1/Questionnaire_NET_Angular) | A Django and React app ported to .NET and Angular: build, share and score forms, with a database per tenant, live updates and an audit log on every write. Built with coding agents from phased plans | C#, ASP.NET Core, EF Core, PostgreSQL, RabbitMQ, Angular |
 | [**piros2**](https://github.com/bthek1/piros2) | The Python predecessor to `ros2_pi`: a distributed ROS 2 Jazzy sensor node on a Raspberry Pi 5 with GPU depth inference and point-cloud fusion | Python, ROS 2, rclpy, Open3D, ONNX Runtime |
 | [**Knowledge docs**](https://bthek1.github.io/) | My notebooks on ML, deep learning, web, tools and ROS 2, published as one federated nbdev + Quarto site | nbdev, Quarto, Jupyter |
 
